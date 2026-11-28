@@ -1,0 +1,35 @@
+# Backend (Maven / Spring Boot)
+target/
+!.mvn/wrapper/maven-wrapper.jar
+HELP.md
+
+# Frontend (Node / Vite)
+node_modules/
+dist/
+.vite/
+*.local
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+.sts4-cache
+
+# Secretos locales
+.env
+.env.*
+!.env.example
+application-local.properties
+application-secret.properties
+
+# Archivos subidos por usuarios (hojas de vida, datos personales)
+uploads/curriculos/*
+!uploads/curriculos/.gitkeep
+
+# Logs y SO
+*.log
+.DS_Store
+Thumbs.db
