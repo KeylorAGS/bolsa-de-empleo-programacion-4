@@ -82,3 +82,5 @@ Usuario `admin` — la clave de ejemplo está indicada en `backend/bolsaempleo.s
 ## Autor
 
 Dave Navarro Madrigal
+Keilor Vargas Segura
+Keneth Jara Herrera
